@@ -1,7 +1,4 @@
 # Autonomous Drone Swarm for Lost-Person Search
-## Robotech NITK Hackathon 2024 - Level 1 Submission
-
-### 🏆 Features Demonstrated
 
 **Detection Efficiency (35%)**
 - Advanced probabilistic detection algorithm
@@ -27,12 +24,3 @@
 - Boids algorithm for natural swarm behavior
 - Real-time video recording with metrics overlay
 - Intelligent target response coordination
-
-### 🚀 Quick Start
-
-```bash
-# Activate environment
-conda activate droneswarm
-
-# Run simulation (automatically records video)
-python run_simulation.py
